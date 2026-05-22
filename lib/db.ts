@@ -30,7 +30,7 @@ export async function getPortfolioProjectById(id: number) {
     SELECT * FROM portfolio_projects 
     WHERE id = ${id}
   `
-  return result[0]
+  return (result as any[])[0]
 }
 
 export async function createPortfolioProject(title: string, category: string, description: string, imageUrl: string) {
@@ -40,7 +40,7 @@ export async function createPortfolioProject(title: string, category: string, de
     VALUES (${title}, ${category}, ${description}, ${imageUrl})
     RETURNING *
   `
-  return result[0]
+  return (result as any[])[0]
 }
 
 // Services
@@ -59,7 +59,7 @@ export async function getServiceById(id: number) {
     SELECT * FROM services 
     WHERE id = ${id}
   `
-  return result[0]
+  return (result as any[])[0]
 }
 
 export async function createService(title: string, description: string, iconName: string, displayOrder: number) {
@@ -69,7 +69,7 @@ export async function createService(title: string, description: string, iconName
     VALUES (${title}, ${description}, ${iconName}, ${displayOrder})
     RETURNING *
   `
-  return result[0]
+  return (result as any[])[0]
 }
 
 // Team Members
@@ -88,7 +88,7 @@ export async function getTeamMemberById(id: number) {
     SELECT * FROM team_members 
     WHERE id = ${id}
   `
-  return result[0]
+  return (result as any[])[0]
 }
 
 export async function createTeamMember(name: string, role: string, bio: string, imageUrl: string, email: string) {
@@ -98,7 +98,7 @@ export async function createTeamMember(name: string, role: string, bio: string, 
     VALUES (${name}, ${role}, ${bio}, ${imageUrl}, ${email})
     RETURNING *
   `
-  return result[0]
+  return (result as any[])[0]
 }
 
 // Client Inquiries
@@ -112,7 +112,7 @@ export async function getClientInquiries(status?: string) {
     `
     return result
   }
-  
+
   const result = await sql`
     SELECT * FROM client_inquiries 
     ORDER BY created_at DESC
@@ -126,7 +126,7 @@ export async function getClientInquiryById(id: number) {
     SELECT * FROM client_inquiries 
     WHERE id = ${id}
   `
-  return result[0]
+  return (result as any[])[0]
 }
 
 export async function createClientInquiry(
@@ -142,7 +142,7 @@ export async function createClientInquiry(
     VALUES (${name}, ${email}, ${phone}, ${projectType}, ${message})
     RETURNING *
   `
-  return result[0]
+  return (result as any[])[0]
 }
 
 export async function updateInquiryStatus(id: number, status: string) {
@@ -153,7 +153,7 @@ export async function updateInquiryStatus(id: number, status: string) {
     WHERE id = ${id}
     RETURNING *
   `
-  return result[0]
+  return (result as any[])[0]
 }
 
 // Blog Articles
@@ -181,7 +181,7 @@ export async function getBlogArticleBySlug(slug: string) {
     SELECT * FROM blog_articles 
     WHERE slug = ${slug} AND published = true
   `
-  return result[0]
+  return (result as any[])[0]
 }
 
 export async function getBlogArticleById(id: number) {
@@ -190,7 +190,7 @@ export async function getBlogArticleById(id: number) {
     SELECT * FROM blog_articles 
     WHERE id = ${id}
   `
-  return result[0]
+  return (result as any[])[0]
 }
 
 export async function createBlogArticle(
@@ -208,7 +208,7 @@ export async function createBlogArticle(
     VALUES (${title}, ${slug}, ${category}, ${content}, ${excerpt}, ${featuredImageUrl}, ${author})
     RETURNING *
   `
-  return result[0]
+  return (result as any[])[0]
 }
 
 export async function publishBlogArticle(id: number) {
@@ -219,5 +219,5 @@ export async function publishBlogArticle(id: number) {
     WHERE id = ${id}
     RETURNING *
   `
-  return result[0]
+  return (result as any[])[0]
 }
