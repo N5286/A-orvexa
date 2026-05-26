@@ -32,18 +32,24 @@ export function OrvexaHeader() {
           <nav className="hidden md:flex items-center gap-8">
             <Link
               href="/portfolio"
+              target="_blank"
+              rel="noopener noreferrer"
               className="text-sm text-foreground hover:text-primary transition-colors"
             >
               Portfolio
             </Link>
             <Link
               href="/services"
+              target="_blank"
+              rel="noopener noreferrer"
               className="text-sm text-foreground hover:text-primary transition-colors"
             >
               Services
             </Link>
             <Link
               href="/about"
+              target="_blank"
+              rel="noopener noreferrer"
               className="text-sm text-foreground hover:text-primary transition-colors"
             >
               About
@@ -74,6 +80,8 @@ export function OrvexaHeader() {
           <div className="md:hidden pb-4 space-y-3 border-t border-border pt-4">
             <Link
               href="/portfolio"
+              target="_blank"
+              rel="noopener noreferrer"
               className="block text-sm text-foreground hover:text-primary transition-colors"
               onClick={() => setIsOpen(false)}
             >
@@ -81,6 +89,8 @@ export function OrvexaHeader() {
             </Link>
             <Link
               href="/services"
+              target="_blank"
+              rel="noopener noreferrer"
               className="block text-sm text-foreground hover:text-primary transition-colors"
               onClick={() => setIsOpen(false)}
             >
@@ -88,6 +98,8 @@ export function OrvexaHeader() {
             </Link>
             <Link
               href="/about"
+              target="_blank"
+              rel="noopener noreferrer"
               className="block text-sm text-foreground hover:text-primary transition-colors"
               onClick={() => setIsOpen(false)}
             >
