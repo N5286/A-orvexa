@@ -4,7 +4,7 @@ export function OrvexaHero() {
   return (
     <section className="relative w-full h-screen bg-background flex items-center justify-center overflow-hidden">
       {/* Fullscreen background image */}
-      <div 
+      <div
         className="absolute inset-0 bg-cover bg-center bg-no-repeat"
         style={{
           backgroundImage: 'url(/images/luxury-penthouse.jpg)',
@@ -29,12 +29,6 @@ export function OrvexaHero() {
             className="px-8 py-3 bg-primary text-primary-foreground rounded text-lg font-medium hover:opacity-90 transition-opacity"
           >
             Start Your Project
-          </a>
-          <a
-            href="#portfolio"
-            className="px-8 py-3 border border-primary text-primary rounded text-lg font-medium hover:bg-primary hover:text-primary-foreground transition-colors"
-          >
-            View Portfolio
           </a>
         </div>
       </div>

@@ -18,8 +18,8 @@ export function OrvexaHeader() {
             <Image
               src="/logo.png"
               alt="Orvexa Interiors"
-              width={90}
-              height={90}
+              width={180}
+              height={180}
               className="h-20 w-auto"
             />
             <div className="hidden sm:block">
